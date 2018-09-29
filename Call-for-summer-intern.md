@@ -31,6 +31,6 @@ Here is a list of potential papers that could be a good fit:
 * Limper, Max, Nicholas Vining, and Alla Sheffer. "[Box cutter: atlas refinement for efficient packing via void elimination](http://www.cs.ubc.ca/labs/imager/tr/2018/BoxCutter/)." ACM Transactions on Graphics (TOG) 37.4 (2018): 153.
 * Chern, Albert and Knöppel , Felix and Pinkall, Ulrich and Schröder, Peter. "[Shape from Metric](http://page.math.tu-berlin.de/~chern/projects/ShapeFromMetric/)." ACM Transactions on Graphics (TOG) 37.4 (2018): 63.
 
-The authors of these papers have all published their reference implementations to help you get started.  Remember, I looking for in-depth understanding of the algorithm and thoughtful engineering decisions in the PR, not just a simple modification of the author's code.
+The authors of these papers have all published their reference implementations to help you get started.  Remember, I am looking for in-depth understanding of the algorithm and thoughtful engineering decisions in the PR, not just a simple modification of the author's code.
 
 -- [Qingnan (James) Zhou](https://cs.nyu.edu/~qnzhou/)
